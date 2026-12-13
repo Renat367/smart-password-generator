@@ -1,0 +1,2 @@
+# Bu layihə yalnız Python standart kitabxanasından istifadə edir.
+# Əlavə paket tələb olunmur.
